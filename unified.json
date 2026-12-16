@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-15T07:30:16Z",
+  "last_updated_utc": "2026-12-16T04:42:42Z",
   "fuentes": {
     "plaza_rural": {
       "url": "https://plazarural.com.uy/promedios",
@@ -29,9 +29,9 @@
     },
     "Borregos": {
       "lote21": {
-        "prom": 7300.0,
-        "max": 7300.0,
-        "min": 7300.0
+        "prom": 9950.0,
+        "max": 10000.0,
+        "min": 9900.0
       }
     },
     "Oveja De Cría 2 O + Enc.": {
@@ -49,6 +49,11 @@
         "min": 4.78,
         "prom_bulto": 721.48
       },
+      "lote21": {
+        "prom": 518.0,
+        "max": 535.0,
+        "min": 500.0
+      },
       "pantalla_uruguay": {
         "prom": 5.09,
         "max": 5.2,
@@ -64,9 +69,9 @@
         "prom_bulto": 739.08
       },
       "lote21": {
-        "prom": 456.0,
-        "max": 462.0,
-        "min": 450.0
+        "prom": 440.0,
+        "max": 440.0,
+        "min": 440.0
       },
       "pantalla_uruguay": {
         "prom": 4.7,
@@ -91,9 +96,9 @@
         "prom_bulto": 889.3
       },
       "lote21": {
-        "prom": 411.0,
-        "max": 510.0,
-        "min": 355.0
+        "prom": 418.0,
+        "max": 500.0,
+        "min": 380.0
       },
       "pantalla_uruguay": {
         "prom": 4.26,
@@ -110,9 +115,9 @@
         "prom_bulto": 1141.99
       },
       "lote21": {
-        "prom": 284.0,
-        "max": 284.0,
-        "min": 284.0
+        "prom": 288.0,
+        "max": 288.0,
+        "min": 288.0
       },
       "pantalla_uruguay": {
         "prom": 3.66,
@@ -129,9 +134,9 @@
         "prom_bulto": 1287.54
       },
       "lote21": {
-        "prom": 319.0,
-        "max": 326.0,
-        "min": 312.0
+        "prom": 312.0,
+        "max": 314.0,
+        "min": 310.0
       },
       "pantalla_uruguay": {
         "prom": 3.16,
@@ -163,11 +168,6 @@
         "min": 3.56,
         "prom_bulto": 749.15
       },
-      "lote21": {
-        "prom": 290.0,
-        "max": 290.0,
-        "min": 290.0
-      },
       "pantalla_uruguay": {
         "prom": 4.13,
         "max": 4.8,
@@ -183,9 +183,9 @@
         "prom_bulto": 875.83
       },
       "lote21": {
-        "prom": 405.0,
-        "max": 431.0,
-        "min": 353.0
+        "prom": 417.0,
+        "max": 480.0,
+        "min": 382.0
       },
       "pantalla_uruguay": {
         "prom": 3.96,
@@ -210,9 +210,9 @@
         "prom_bulto": 1039.19
       },
       "lote21": {
-        "prom": 339.0,
-        "max": 385.0,
-        "min": 310.0
+        "prom": 368.0,
+        "max": 421.0,
+        "min": 308.0
       }
     },
     "Vaquillonas mas de 2 años": {
@@ -225,9 +225,9 @@
     },
     "Vaquillonas sin servicio": {
       "lote21": {
-        "prom": 302.0,
-        "max": 302.0,
-        "min": 302.0
+        "prom": 268.0,
+        "max": 268.0,
+        "min": 268.0
       },
       "pantalla_uruguay": {
         "prom": 3.46,
@@ -280,15 +280,22 @@
         "prom_bulto": 1090.67
       },
       "lote21": {
-        "prom": 256.0,
-        "max": 267.0,
-        "min": 250.0
+        "prom": 257.0,
+        "max": 278.0,
+        "min": 236.0
       },
       "pantalla_uruguay": {
         "prom": 2.64,
         "max": 2.85,
         "min": 2.4,
         "prom_bulto": 1070.0
+      }
+    },
+    "Borregas 2 Dientes": {
+      "lote21": {
+        "prom": 10800.0,
+        "max": 10800.0,
+        "min": 10800.0
       }
     },
     "Bovino Criollo Uruguayo": {
@@ -315,9 +322,9 @@
         "prom_bulto": 79.81
       },
       "lote21": {
-        "prom": 6500.0,
-        "max": 6500.0,
-        "min": 6500.0
+        "prom": 8200.0,
+        "max": 8500.0,
+        "min": 7900.0
       }
     },
     "Corderos/As": {
@@ -330,30 +337,16 @@
     },
     "Corderos/As Mamones": {
       "lote21": {
-        "prom": 6700.0,
-        "max": 6700.0,
-        "min": 6700.0
-      }
-    },
-    "Ovejas De Crã­A": {
-      "lote21": {
-        "prom": 11400.0,
-        "max": 11400.0,
-        "min": 11400.0
-      }
-    },
-    "Ovejas Piezas De Crã­A": {
-      "lote21": {
-        "prom": 8000.0,
-        "max": 8000.0,
-        "min": 8000.0
+        "prom": 5500.0,
+        "max": 5500.0,
+        "min": 5500.0
       }
     },
     "Piezas De Crã­A": {
       "lote21": {
-        "prom": 78905.0,
-        "max": 91000.0,
-        "min": 68500.0
+        "prom": 78236.0,
+        "max": 83000.0,
+        "min": 71500.0
       }
     },
     "Vacas Entoradas": {
@@ -372,9 +365,9 @@
         "prom_bulto": 1007.42
       },
       "lote21": {
-        "prom": 1137.5,
-        "max": 1320.0,
-        "min": 1060.0
+        "prom": 1160.0,
+        "max": 1160.0,
+        "min": 1160.0
       }
     },
     "Vientres Pi": {
@@ -387,9 +380,9 @@
     },
     "Vientres Preã±Ados": {
       "lote21": {
-        "prom": 1293.57,
-        "max": 1375.0,
-        "min": 1130.0
+        "prom": 1373.33,
+        "max": 1695.0,
+        "min": 1250.0
       }
     }
   }
