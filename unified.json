@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-16T19:51:13Z",
+  "last_updated_utc": "2026-12-17T16:25:30Z",
   "fuentes": {
     "plaza_rural": {
       "url": "https://plazarural.com.uy/promedios",
@@ -19,14 +19,6 @@
     }
   },
   "categorias": {
-    "Corderos y Corderas": {
-      "plaza_rural": {
-        "prom": 62.68,
-        "max": 70.0,
-        "min": 50.0,
-        "prom_bulto": 62.68
-      }
-    },
     "Borregos": {
       "lote21": {
         "prom": 9950.0,
@@ -40,20 +32,12 @@
         "prom_bulto": 85.0
       }
     },
-    "Oveja De Cría 2 O + Enc.": {
-      "plaza_rural": {
-        "prom": 107.67,
-        "max": 110.0,
-        "min": 91.0,
-        "prom_bulto": 107.67
-      }
-    },
     "Terneros hasta 140kg": {
       "plaza_rural": {
-        "prom": 5.73,
-        "max": 6.5,
-        "min": 4.78,
-        "prom_bulto": 721.48
+        "prom": 5.55,
+        "max": 5.55,
+        "min": 5.55,
+        "prom_bulto": 749.25
       },
       "lote21": {
         "prom": 518.0,
@@ -63,10 +47,10 @@
     },
     "Terneros entre 140 y 180kg": {
       "plaza_rural": {
-        "prom": 4.56,
-        "max": 4.68,
-        "min": 4.46,
-        "prom_bulto": 739.08
+        "prom": 4.68,
+        "max": 5.29,
+        "min": 4.16,
+        "prom_bulto": 769.34
       },
       "lote21": {
         "prom": 440.0,
@@ -82,18 +66,18 @@
     },
     "Terneros mas de 180kg": {
       "plaza_rural": {
-        "prom": 4.0,
-        "max": 4.53,
-        "min": 3.46,
-        "prom_bulto": 915.53
+        "prom": 4.2,
+        "max": 4.42,
+        "min": 3.7,
+        "prom_bulto": 949.19
       }
     },
     "Terneros": {
       "plaza_rural": {
-        "prom": 4.08,
-        "max": 6.5,
-        "min": 3.46,
-        "prom_bulto": 889.3
+        "prom": 4.41,
+        "max": 5.55,
+        "min": 3.7,
+        "prom_bulto": 861.58
       },
       "lote21": {
         "prom": 418.0,
@@ -108,12 +92,6 @@
       }
     },
     "Novillos 1 a 2 años": {
-      "plaza_rural": {
-        "prom": 3.54,
-        "max": 4.23,
-        "min": 3.3,
-        "prom_bulto": 1141.99
-      },
       "lote21": {
         "prom": 288.0,
         "max": 288.0,
@@ -127,12 +105,6 @@
       }
     },
     "Novillos 2 a 3 años": {
-      "plaza_rural": {
-        "prom": 3.28,
-        "max": 3.55,
-        "min": 3.05,
-        "prom_bulto": 1287.54
-      },
       "lote21": {
         "prom": 312.0,
         "max": 314.0,
@@ -146,12 +118,6 @@
       }
     },
     "Novillos mas de 3 años": {
-      "plaza_rural": {
-        "prom": 3.03,
-        "max": 3.1,
-        "min": 2.85,
-        "prom_bulto": 1392.81
-      },
       "pantalla_uruguay": {
         "prom": 3.04,
         "max": 3.04,
@@ -168,12 +134,6 @@
       }
     },
     "Terneros / Terneras": {
-      "plaza_rural": {
-        "prom": 4.19,
-        "max": 5.54,
-        "min": 3.56,
-        "prom_bulto": 749.15
-      },
       "pantalla_uruguay": {
         "prom": 3.97,
         "max": 4.39,
@@ -182,12 +142,6 @@
       }
     },
     "Terneras": {
-      "plaza_rural": {
-        "prom": 3.9,
-        "max": 4.9,
-        "min": 3.31,
-        "prom_bulto": 875.83
-      },
       "lote21": {
         "prom": 417.0,
         "max": 480.0,
@@ -209,24 +163,10 @@
       }
     },
     "Vaquillonas de 1 a 2 años": {
-      "plaza_rural": {
-        "prom": 3.49,
-        "max": 4.07,
-        "min": 3.02,
-        "prom_bulto": 1039.19
-      },
       "lote21": {
         "prom": 368.0,
         "max": 421.0,
         "min": 308.0
-      }
-    },
-    "Vaquillonas mas de 2 años": {
-      "plaza_rural": {
-        "prom": 3.25,
-        "max": 3.43,
-        "min": 3.03,
-        "prom_bulto": 1062.9
       }
     },
     "Vaquillonas sin servicio": {
@@ -234,35 +174,49 @@
         "prom": 268.0,
         "max": 268.0,
         "min": 268.0
+      },
+      "pantalla_uruguay": {
+        "prom": 3.01,
+        "max": 3.01,
+        "min": 3.01,
+        "prom_bulto": 1201.0
+      }
+    },
+    "Vaquillonas preñadas": {
+      "pantalla_uruguay": {
+        "prom": 1513.0,
+        "max": 1550.0,
+        "min": 1500.0,
+        "prom_bulto": 1513.0
       }
     },
     "Vientres Preñados": {
-      "plaza_rural": {
-        "prom": 1339.17,
-        "max": 1670.0,
-        "min": 1220.0,
-        "prom_bulto": 1339.17
+      "pantalla_uruguay": {
+        "prom": 1320.0,
+        "max": 1390.0,
+        "min": 1200.0,
+        "prom_bulto": 1320.0
       }
     },
     "Piezas de cría": {
-      "plaza_rural": {
-        "prom": 834.94,
-        "max": 1065.0,
-        "min": 660.0,
-        "prom_bulto": 834.94
+      "pantalla_uruguay": {
+        "prom": 817.0,
+        "max": 890.0,
+        "min": 700.0,
+        "prom_bulto": 817.0
       }
     },
     "Vacas de Invernada": {
-      "plaza_rural": {
-        "prom": 2.72,
-        "max": 2.87,
-        "min": 2.49,
-        "prom_bulto": 1090.67
-      },
       "lote21": {
         "prom": 257.0,
         "max": 278.0,
         "min": 236.0
+      },
+      "pantalla_uruguay": {
+        "prom": 2.59,
+        "max": 2.7,
+        "min": 2.41,
+        "prom_bulto": 1122.0
       }
     },
     "Borregas": {
@@ -280,29 +234,7 @@
         "min": 10800.0
       }
     },
-    "Bovino Criollo Uruguayo": {
-      "plaza_rural": {
-        "prom": 3.8,
-        "max": 3.8,
-        "min": 3.8,
-        "prom_bulto": 611.8
-      }
-    },
-    "Capones 2-4 Di": {
-      "plaza_rural": {
-        "prom": 80.0,
-        "max": 80.0,
-        "min": 80.0,
-        "prom_bulto": 80.0
-      }
-    },
     "Corderos Dl": {
-      "plaza_rural": {
-        "prom": 79.81,
-        "max": 82.5,
-        "min": 73.0,
-        "prom_bulto": 79.81
-      },
       "lote21": {
         "prom": 8200.0,
         "max": 8500.0,
@@ -348,12 +280,6 @@
       }
     },
     "Vientres Entorados": {
-      "plaza_rural": {
-        "prom": 1007.42,
-        "max": 1275.0,
-        "min": 873.0,
-        "prom_bulto": 1007.42
-      },
       "lote21": {
         "prom": 1160.0,
         "max": 1160.0,
