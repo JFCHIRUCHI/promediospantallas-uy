@@ -1,9 +1,9 @@
 {
-  "last_updated_utc": "2026-12-17T16:25:30Z",
+  "last_updated_utc": "2026-12-18T16:08:36Z",
   "fuentes": {
     "plaza_rural": {
-      "url": "https://plazarural.com.uy/promedios",
-      "fecha": null
+      "url": null,
+      "error": "No se encontró tabla en https://plazarural.com.uy/promedios"
     },
     "lote21": {
       "url": "https://www.lote21.uy/promedios.asp",
@@ -14,8 +14,8 @@
       "fecha": null
     },
     "acg": {
-      "url": "https://acg.com.uy/?post_type=precio_semanal",
-      "fecha": null
+      "url": null,
+      "error": "HTTPSConnectionPool(host='acg.com.uy', port=443): Max retries exceeded with url: /?post_type=precio_semanal (Caused by NewConnectionError(\"HTTPSConnection(host='acg.com.uy', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     }
   },
   "categorias": {
@@ -33,12 +33,6 @@
       }
     },
     "Terneros hasta 140kg": {
-      "plaza_rural": {
-        "prom": 5.55,
-        "max": 5.55,
-        "min": 5.55,
-        "prom_bulto": 749.25
-      },
       "lote21": {
         "prom": 518.0,
         "max": 535.0,
@@ -46,12 +40,6 @@
       }
     },
     "Terneros entre 140 y 180kg": {
-      "plaza_rural": {
-        "prom": 4.68,
-        "max": 5.29,
-        "min": 4.16,
-        "prom_bulto": 769.34
-      },
       "lote21": {
         "prom": 440.0,
         "max": 440.0,
@@ -64,21 +52,7 @@
         "prom_bulto": 732.0
       }
     },
-    "Terneros mas de 180kg": {
-      "plaza_rural": {
-        "prom": 4.2,
-        "max": 4.42,
-        "min": 3.7,
-        "prom_bulto": 949.19
-      }
-    },
     "Terneros": {
-      "plaza_rural": {
-        "prom": 4.41,
-        "max": 5.55,
-        "min": 3.7,
-        "prom_bulto": 861.58
-      },
       "lote21": {
         "prom": 418.0,
         "max": 500.0,
