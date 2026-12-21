@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-20T15:37:29Z",
+  "last_updated_utc": "2026-12-21T19:45:01Z",
   "fuentes": {
     "plaza_rural": {
       "url": "https://plazarural.com.uy/promedios",
@@ -14,8 +14,8 @@
       "fecha": null
     },
     "acg": {
-      "url": "https://acg.com.uy/?post_type=precio_semanal",
-      "fecha": null
+      "url": null,
+      "error": "403 Client Error: Forbidden for url: https://acg.com.uy/?post_type=precio_semanal"
     }
   },
   "categorias": {
